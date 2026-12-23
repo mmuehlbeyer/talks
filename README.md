@@ -1,10 +1,20 @@
 # slides and scripts from my talks
 
-### Foreign data what
+find the slides for the talks in the subfolder above :-) 
 
-talk I've given at [PostgreSQL user group NRW](https://meetu.ps/e/PsNky/k17qn/i) on October 9th in Dortmund
+if there have been some demos shown during the talk
+the respective files should be there as well.
+
+table of contents:
+
+### Apache Kafka & streaming stuff
+
+- [Hitchhiker guide Apache Kafka Migration - Current London](hitchhiker-guide-apache-kafka-data-migration-current-london-2026)
+
+- [Hitchhiker guide Apache Kafka Migration - IT Tage 2025](hitchhiker-guide-apache-kafka-data-migration-ittage-2025)
 
 
-### Event Streaming or RDBMS - choose your weapon
+### Oracle stuff
 
-talk I've given at [DOAG K+A 2025](https://meine.doag.org/events/anwenderkonferenz/2025/agenda/agendaView.defaultView/#eventDay.all) on November 18 in Nuremberg.
+### PostgreSQL stuff
+
